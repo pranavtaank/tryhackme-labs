@@ -1,6 +1,8 @@
 # tryhackme-labs
 My TryHackMe cybersecurity lab notes, documenting completed rooms, tools used, key concepts, and lessons learned.
 
+**TryHackMe profile:** [whatttheheck](https://tryhackme.com/p/whatttheheck)
+
 # TryHackMe Lab Notes
 
 My notes from completed cybersecurity rooms, written in my own words.
